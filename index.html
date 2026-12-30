@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Muhammad Asghar is a beginner web developer from Jalal Pur Jattan, Gujrat, Pakistan.">
+<meta name="author" content="Muhammad Asghar">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muhammad Asghar | Beginner Web Developer">
+<meta property="og:description" content="Muhammad Asghar is a beginner web developer from Jalal Pur Jattan, Gujrat, Pakistan.">
+<title>Muhammad Asghar | Beginner Web Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root { color-scheme: light; --bg:#f6f8fc; --surface:#ffffff; --text:#1b2945; --muted:#52617c; --accent:#3659c9; --on-accent:#ffffff; --pop:#f5dfaa; --on-pop:#463918; --line:#d8e0ee; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --bg:#101a31; --surface:#172440; --text:#e8eefc; --muted:#b7c3db; --accent:#a6bdff; --on-accent:#101a31; --pop:#4a3d23; --on-pop:#ffe7ad; --line:#344363; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--bg); color: var(--text); font: 1.05rem/1.6 Figtree, system-ui, sans-serif; }
+.wrap { max-width: 56rem; margin: 0 auto; padding: 0 1.25rem; }
+h1, h2, h3, .logo { font-family: "Bricolage Grotesque", system-ui, sans-serif; line-height: 1.15; }
+h1 { font-size: clamp(2.6rem, 10vw, 5.5rem); font-weight: 800; letter-spacing: -.04em; }
+h2 { font-size: 1.8rem; margin-bottom: .9rem; }
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid var(--pop); outline-offset: 3px; }
+header { background: var(--surface); border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; padding-top: 1rem; padding-bottom: 1rem; }
+.logo { font-weight: 800; font-size: 1.25rem; }
+nav { display: flex; gap: .25rem .5rem; flex-wrap: wrap; }
+nav a { border-radius: .45rem; padding: .35rem .55rem; text-decoration: none; font-weight: 600; }
+nav a:hover { background: var(--bg); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(10rem, 16rem); align-items: center; gap: clamp(1.5rem, 5vw, 3rem); padding: clamp(3rem, 8vw, 4rem) 1.25rem clamp(3.25rem, 9vw, 5rem); }
+.hero p { color: var(--muted); font-size: clamp(1.15rem, 4.5vw, 1.3rem); max-width: 34rem; margin: .9rem 0 1.6rem; }
+.profile-image { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top center; border: 1px solid var(--line); border-radius: 1rem; box-shadow: 0 1rem 2.5rem rgba(27, 41, 69, .12); }
+.role { display: inline-block; background: var(--pop); color: var(--on-pop); font-weight: 600; padding: .35rem .85rem; margin-top: 1rem; border-radius: 999px; }
+.button { display: inline-block; background: var(--accent); color: var(--on-accent); padding: .8rem 1.25rem; border-radius: .55rem; text-decoration: none; font-weight: 600; }
+section.block { border-top: 1px solid var(--line); padding-top: clamp(2rem, 6vw, 3rem); padding-bottom: clamp(2rem, 6vw, 3rem); }
+.skills { list-style: none; display: flex; flex-wrap: wrap; gap: .6rem; }
+.skills li { border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 2rem; padding: .35rem .9rem; }
+.projects { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+.projects article { background: var(--surface); border: 1px solid var(--line); border-radius: .8rem; padding: 1rem; }
+.projects h3 { margin-bottom: .4rem; }
+.projects p, #contact p { color: var(--muted); }
+#contact p + p { margin-top: .35rem; }
+.shot { aspect-ratio: 16 / 10; background: var(--bg); color: var(--muted); border: 1px dashed var(--line); border-radius: .55rem; display: grid; place-items: center; margin-bottom: .85rem; }
+footer .wrap { border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding-top: 1.5rem; padding-bottom: 2rem; }
+footer span { color: var(--muted); }
+@media (max-width: 30rem) {
+  header .wrap { align-items: flex-start; gap: .55rem; }
+  nav { width: 100%; gap: .2rem .3rem; }
+  nav a { padding: .3rem .45rem; font-size: .95rem; }
+  h1 { max-width: 14ch; font-size: clamp(2.3rem, 10vw, 2.8rem); }
+  .hero { grid-template-columns: 1fr; }
+  .profile-image { max-width: 16rem; justify-self: center; }
+}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="wrap">
+    <span class="logo">Muhammad Asghar</span>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div>
+      <h1>Muhammad Asghar</h1>
+      <span class="role">Beginner Web Developer</span>
+      <p>I build simple, clear websites that work well on phones and computers.</p>
+      <a class="button" href="#projects">View Projects</a>
+    </div>
+    <img class="profile-image" src="./profile.jpg" alt="Portrait of Muhammad Asghar">
+  </section>
+
+  <section class="block wrap" id="about">
+    <h2>About</h2>
+    <p>I am a beginner web developer from Jalal Pur Jattan, Gujrat, Pakistan. I am learning how to build websites with HTML, CSS and JavaScript. My goal is to create useful websites and grow my skills through practice.</p>
+  </section>
+
+  <section class="block wrap" id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Basic JavaScript</li>
+      <li>Responsive design</li>
+    </ul>
+  </section>
+
+  <section class="block wrap" id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article>
+        <div class="shot">Image placeholder</div>
+        <h3>To-Do List</h3>
+        <p>Practice project for adding and removing daily tasks. Tools: HTML, CSS, JavaScript.</p>
+      </article>
+      <article>
+        <div class="shot">Image placeholder</div>
+        <h3>Bakery Landing Page</h3>
+        <p>Practice project for an imaginary bakery. Tools: HTML, CSS.</p>
+      </article>
+      <article>
+        <div class="shot">Image placeholder</div>
+        <h3>Simple Calculator</h3>
+        <p>Practice project for basic sums. Tools: HTML, CSS, JavaScript.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block wrap" id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+    <p>GitHub: github.com/your-username (sample)</p>
+    <p>LinkedIn: linkedin.com/in/your-name (sample)</p>
+    <p>City: Jalal Pur Jattan, Gujrat</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Muhammad Asghar</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+</body>
+</html>
